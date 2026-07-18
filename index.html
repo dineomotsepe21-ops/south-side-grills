@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>South Side Grills — Protea Glen, Soweto | Kotas, Burgers, Wraps & Ribs</title>
+<meta name="description" content="South Side Grills in Protea Glen, Soweto — hand-loaded kotas, smash burgers, chip-stuffed wraps, sticky ribs and cartel platters. Food made with love is our religion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Caveat:wght@600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-emblem">SSG</span>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-text">Firing up the grill…</p>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Navigation -->
+<header class="nav" id="mainNav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark">SS</span>
+      <span class="nav-logo-text">South Side <em>Grills</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#reviews" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+27849938798" class="btn btn-ghost nav-order-desktop">Order Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="drip drip-1"></div>
+    <div class="drip drip-2"></div>
+    <div class="grill-glow"></div>
+  </div>
+  <div class="floating-shapes" id="floatingShapes"></div>
+  <div class="smoke-layer" id="smokeLayer"></div>
+
+  <div class="hero-inner">
+    <p class="hero-eyebrow reveal-up">Protea Glen · Soweto</p>
+    <h1 class="hero-title" id="heroTitle" aria-label="Food Made With Love Is Our Religion">
+      <span class="line" data-line="1">Food Made</span>
+      <span class="line" data-line="2">With <span class="accent-text">Love</span> Is</span>
+      <span class="line" data-line="3">Our Religion</span>
+    </h1>
+    <p class="hero-sub reveal-up">Loaded kotas, smash burgers and sauce-drenched wraps, built by hand on the South Side — one order at a time.</p>
+    <div class="hero-cta reveal-up">
+      <a href="tel:+27849938798" class="btn btn-primary ripple">
+        <span>Order Now</span>
+      </a>
+      <a href="#menu" class="btn btn-outline ripple">
+        <span>View Menu</span>
+      </a>
+    </div>
+    <div class="hero-scroll-cue">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-inner about-grid">
+    <div class="about-media reveal">
+      <div class="img-placeholder tilt" data-label="Restaurant Photo">
+        <div class="ph-icon">📷</div>
+        <span>Storefront photo goes here</span>
+      </div>
+      <div class="about-badge">
+        <strong>2023</strong>
+        <span>Established</span>
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow reveal-up">Our Story</p>
+      <h2 class="section-title reveal-up">Built on the South Side,<br>served with <span class="accent-text">love</span>.</h2>
+      <p class="reveal-up">South Side Grills started as a family plan to turn a hard year into something the block could gather around. What we cook hasn't changed since day one: fresh cuts on the grill, chips fried to order, and our own sauces layered on until the box can barely close.</p>
+      <p class="reveal-up">Every kota, wrap and burger leaves the window the way we'd want to eat it ourselves — generous, messy, and made for people who came hungry.</p>
+      <div class="about-stats reveal-up">
+        <div class="stat"><strong>100%</strong><span>Fresh, made to order</span></div>
+        <div class="stat"><strong>Family</strong><span>Owned & run</span></div>
+        <div class="stat"><strong>Soweto</strong><span>Proudly local</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CATEGORIES / MENU -->
+<section class="categories" id="menu">
+  <div class="section-inner">
+    <p class="eyebrow center reveal-up">The Menu</p>
+    <h2 class="section-title center reveal-up">Pick your <span class="accent-text">weapon</span>.</h2>
+    <p class="section-lead center reveal-up">Tap a category for the full line-up and prices.</p>
+
+    <div class="cat-grid">
+      <button class="cat-card reveal" data-cat="burgers">
+        <div class="cat-media img-placeholder" data-label="Burgers"><div class="ph-icon">🍔</div></div>
+        <div class="cat-body">
+          <h3>Burgers</h3>
+          <p>Smash-style, stacked to order</p>
+          <span class="cat-from">From R75</span>
+        </div>
+      </button>
+
+      <button class="cat-card reveal" data-cat="wraps">
+        <div class="cat-media img-placeholder" data-label="Wraps"><div class="ph-icon">🌯</div></div>
+        <div class="cat-body">
+          <h3>Wraps</h3>
+          <p>Chicken or beef, loaded with chips</p>
+          <span class="cat-from">From R80</span>
+        </div>
+      </button>
+
+      <button class="cat-card reveal" data-cat="ribs">
+        <div class="cat-media img-placeholder" data-label="Ribs"><div class="ph-icon">🥩</div></div>
+        <div class="cat-body">
+          <h3>Ribs</h3>
+          <p>Sticky, slow-grilled, sauced heavy</p>
+          <span class="cat-from">From R80</span>
+        </div>
+      </button>
+
+      <button class="cat-card reveal" data-cat="kota">
+        <div class="cat-media img-placeholder" data-label="Kota"><div class="ph-icon">🍞</div></div>
+        <div class="cat-body">
+          <h3>Kota</h3>
+          <p>The block's classic, our signature sauces</p>
+          <span class="cat-from">From R30</span>
+        </div>
+      </button>
+
+      <button class="cat-card reveal" data-cat="platters">
+        <div class="cat-media img-placeholder" data-label="Platters"><div class="ph-icon">🥘</div></div>
+        <div class="cat-body">
+          <h3>Cartel Platters</h3>
+          <p>Built for the whole table</p>
+          <span class="cat-from">From R350</span>
+        </div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- POPUP MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card" id="modalCard" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-media img-placeholder" id="modalMedia"><div class="ph-icon">🍽️</div></div>
+    <div class="modal-body">
+      <p class="eyebrow" id="modalEyebrow">Category</p>
+      <h3 id="modalTitle">Title</h3>
+      <p class="modal-desc" id="modalDesc">Description</p>
+      <ul class="modal-list" id="modalList"></ul>
+      <a href="tel:+27849938798" class="btn btn-primary ripple modal-cta">Call to Order</a>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <p class="eyebrow center reveal-up">Gallery</p>
+    <h2 class="section-title center reveal-up">From our <span class="accent-text">grill</span> to your box.</h2>
+    <div class="masonry" id="masonryGrid">
+      <div class="masonry-item img-placeholder tilt tall" data-label="Kota shot"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt" data-label="Burger shot"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt short" data-label="Ribs shot"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt" data-label="Wrap shot"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt tall" data-label="Platter shot"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt short" data-label="Storefront"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt" data-label="Behind the grill"><div class="ph-icon">📷</div></div>
+      <div class="masonry-item img-placeholder tilt tall" data-label="Loaded chips"><div class="ph-icon">📷</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="section-inner">
+    <p class="eyebrow center reveal-up">The Experience</p>
+    <h2 class="section-title center reveal-up">Why the South Side <span class="accent-text">shows up</span>.</h2>
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-icon">🥬</div>
+        <h3>Fresh Ingredients</h3>
+        <p>Chips cut and fried the same day, lettuce crisp, nothing sitting around.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon">🔥</div>
+        <h3>Premium Meats</h3>
+        <p>Rump, rib and rump — grilled to order, never rushed.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon">🤝</div>
+        <h3>Quality Service</h3>
+        <p>Hloni and the team know your order before you finish saying it.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon">👨‍👩‍👧‍👦</div>
+        <h3>Family Atmosphere</h3>
+        <p>A family business, run like one — warm, direct, no pretence.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon">💰</div>
+        <h3>Affordable Meals</h3>
+        <p>Real portions at prices that make sense for the block.</p>
+      </div>
+      <div class="exp-card reveal">
+        <div class="exp-icon">📦</div>
+        <h3>Large Portions</h3>
+        <p>The Bazooka isn't a gimmick — come hungry, leave full.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <p class="eyebrow center reveal-up">Word on the Block</p>
+    <h2 class="section-title center reveal-up">What people are <span class="accent-text">saying</span>.</h2>
+  </div>
+  <div class="review-track-wrap reveal">
+    <div class="review-track" id="reviewTrack">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The Chicken Wrap and Ribs combo doesn't leave, it's the first thing I look for when I'm hungry."</p>
+        <span class="reviewer">— Regular Customer</span>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Ordered the Bazooka for the family. It fed four of us and we still had leftovers."</p>
+        <span class="reviewer">— Local Customer</span>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Their signature sauce on the After Skul kota is the reason I keep coming back."</p>
+        <span class="reviewer">— Soweto Local</span>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Friendly service every time, and the portions actually match the price."</p>
+        <span class="reviewer">— Delivery Customer</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Visit or Order</p>
+      <h2 class="section-title">Find us on <span class="accent-text">the South Side</span>.</h2>
+
+      <div class="info-row">
+        <span class="info-icon">📍</span>
+        <div>
+          <strong>Address</strong>
+          <p>7737 Lehele Street, Protea Glen, Soweto, Gauteng, 1819</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">📞</span>
+        <div>
+          <strong>Phone / WhatsApp</strong>
+          <p><a href="tel:+27849938798">+27 84 993 8798</a></p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">🕒</span>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon &amp; Tue: 11:30 – 20:00<br>Wed – Sun: 11:00 – 20:00</p>
+        </div>
+      </div>
+      <div class="info-row">
+        <span class="info-icon">📱</span>
+        <div>
+          <strong>Follow Us</strong>
+          <p class="social-row">
+            <a href="#" class="social-pill">TikTok · @south.side.grills</a>
+            <a href="#" class="social-pill">Facebook</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-actions">
+        <a href="tel:+27849938798" class="btn btn-primary ripple">Call Now</a>
+        <a href="https://wa.me/27849938798" class="btn btn-outline ripple" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=7737+Lehele+Street+Protea+Glen+Soweto" class="btn btn-ghost ripple" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+
+    <div class="contact-map reveal">
+      <div class="img-placeholder map-placeholder" data-label="Google Maps Embed">
+        <div class="ph-icon">🗺️</div>
+        <span>Map embed placeholder — insert live Google Maps for 7737 Lehele Street, Protea Glen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo-text">South Side <em>Grills</em></span>
+      <p>Food made with love is our religion.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h4>Visit</h4>
+      <p>7737 Lehele Street<br>Protea Glen, Soweto, 1819</p>
+      <p><a href="tel:+27849938798">+27 84 993 8798</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> South Side Grills. All rights reserved.</p>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
